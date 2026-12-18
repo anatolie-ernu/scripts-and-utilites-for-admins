@@ -50,6 +50,12 @@ Website: [https://www.ernu.eu](https://www.ernu.eu)
 | [Drupal Site Backup](scripts/backup/drupal-site-backup/) | Creates verified MySQL/MariaDB and filesystem backup sets, checksums them and applies retention only to complete sets. | [README](scripts/backup/drupal-site-backup/README.md) |
 | [Drupal Permissions](scripts/backup/drupal-permissions/) | Applies controlled ownership, file/directory modes and SELinux contexts to a Drupal document root. | [README](scripts/backup/drupal-permissions/README.md) |
 
+## Guides
+
+| Guide | Description |
+|---|---|
+| [IIS Path Traversal](docs/ERNU_EU_Ghid_IIS_Path_Traversal_RO.pdf) | Protecție împotriva path traversal în Microsoft IIS: echivalentul `.htaccess`, Request Filtering, URL Rewrite, validarea căilor în cod și permisiuni NTFS. |
+
 ## Repository structure
 
 ```text
